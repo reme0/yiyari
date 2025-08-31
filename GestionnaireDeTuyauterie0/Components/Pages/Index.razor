@@ -1,0 +1,57 @@
+
+@page "/"
+@attribute [Authorize]
+
+
+<PageTitle>Accueil</PageTitle>
+<RadzenRow Style="min-height: 90vh; margin-left:-50px; margin-top:-45px;margin-right:-45px;margin-bottom:-70px;display:flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background-image: url('/images/logo8-login.png'); background-size:cover; background-position:center;">
+<RadzenColumn Size="12">
+<RadzenText Text="Bienvenue à" TextStyle="TextStyle.DisplayH2" TagName="TagName.H1" Style="color: black; font-weight: bold;" />
+<RadzenText Text="GestionnaireDeTuyauterie !" TextStyle="TextStyle.DisplayH2" TagName="TagName.H2" Style="color: #0056b3; font-weight: bold;" />
+<RadzenText Text=""
+TextStyle="TextStyle.Body1" TagName="TagName.P"
+Style="font-size: 22px; line-height: 10px; color:black; font-weight: bold;" />
+</RadzenColumn>
+ <RadzenColumn Size="12">
+<RadzenRow ColumnGap="20">
+<!-- Employés -->
+<RadzenColumn Size="12" SizeMD="4">
+<RadzenCard Style="padding: 20px; min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+<RadzenText Text="Totals" TextStyle="TextStyle.H5" TagName="TagName.H3" Style="font-weight: bold;" />
+<RadzenText Text="Gérer les totaux pour chaque client" Style="margin-top: 10px;" />
+<RadzenButton Text="VOIR TOTALS"
+Style="margin-top: 20px;"
+ButtonStyle="ButtonStyle.Primary"
+Click="@(() => NavigationManager.NavigateTo("/totals"))" />
+</RadzenCard>
+</RadzenColumn>
+
+<!-- Départements -->
+<RadzenColumn Size="12" SizeMD="4">
+<RadzenCard Style="padding: 20px; min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+<RadzenText Text="TotalVilles" TextStyle="TextStyle.H5" TagName="TagName.H3" Style="font-weight: bold;" />
+<RadzenText Text="Gérer les totaux par ville" Style="margin-top: 10px;" />
+<RadzenButton Text=" VOIR TOTALVILLES"
+Style="margin-top: 20px;"
+ButtonStyle="ButtonStyle.Primary"
+Click="@(() => NavigationManager.NavigateTo("/total-villes"))" />
+</RadzenCard>
+</RadzenColumn>
+
+<!-- Postes -->
+<RadzenColumn Size="12" SizeMD="4">
+<RadzenCard Style="padding: 20px; min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+<RadzenText Text="TotalGenerals" TextStyle="TextStyle.H5" TagName="TagName.H3" Style="font-weight: bold;" />
+<RadzenText Text="Total de tous les clients" Style="margin-top: 10px;" />
+<RadzenButton Text=" VOIR TOTALGENERALS"
+Style="margin-top: 20px;"
+ButtonStyle="ButtonStyle.Primary"
+Click="@(() => NavigationManager.NavigateTo("/total-generals"))" />
+</RadzenCard>
+</RadzenColumn>
+</RadzenRow>
+</RadzenColumn>
+
+<!-- Bouton Ajout Employé -->
+
+</RadzenRow>

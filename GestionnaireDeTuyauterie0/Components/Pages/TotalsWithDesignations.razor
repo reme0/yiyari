@@ -1,0 +1,41 @@
+@page "/totals-with-designations"
+
+@attribute [Authorize]
+<PageTitle>TotalsWithDesignations</PageTitle>
+<RadzenStack>
+    <RadzenRow AlignItems="AlignItems.Center">
+        <RadzenColumn Size="12" SizeMD="6">
+            <RadzenText Text="TotalsWithDesignations" TextStyle="TextStyle.H3" TagName="TagName.H1" style="margin: 0" />
+        </RadzenColumn>
+        <RadzenColumn Size="12" SizeMD="6">
+            <RadzenStack Orientation="Orientation.Horizontal" AlignItems="AlignItems.Center" JustifyContent="JustifyContent.End" Gap="0.5rem">
+                <RadzenSplitButton Icon="get_app" Text="Export" Click="@ExportClick" Variant="Variant.Flat" Shade="Shade.Lighter">
+                    <RadzenSplitButtonItem Text="Excel" Value="xlsx" />
+                    <RadzenSplitButtonItem Text="CSV" Value="csv" />
+                </RadzenSplitButton>
+            </RadzenStack>
+        </RadzenColumn>
+    </RadzenRow>
+    <RadzenTextBox Placeholder="Search ..." style="display: block; width: 100%" @oninput="@Search" aria-label="Search by all string columns" />
+    <RadzenRow>
+      <RadzenColumn SizeMD=12>
+        <RadzenDataGrid @ref="grid0" ColumnWidth="200px"   AllowFiltering="true" FilterMode="FilterMode.Advanced" AllowPaging="true" AllowSorting="true" ShowPagingSummary="true" PageSizeOptions=@(new int[]{5, 10, 20, 30})
+            Data="@(totalsWithDesignations)" TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation">
+            <Columns>
+                <RadzenDataGridColumn TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation" Property="ClientId" Title="Client Id">
+                </RadzenDataGridColumn>
+                <RadzenDataGridColumn TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation" Property="ClientName" Title="Client Name">
+                </RadzenDataGridColumn>
+                <RadzenDataGridColumn TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation" Property="Designation" Title="Designation">
+                </RadzenDataGridColumn>
+                <RadzenDataGridColumn TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation" Property="TotalQuantité" Title="Total Quantité">
+                </RadzenDataGridColumn>
+                <RadzenDataGridColumn TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalsWithDesignation" Property="TotalValeur" Title="Total Valeur">
+                </RadzenDataGridColumn>
+            </Columns>
+
+        </RadzenDataGrid>
+
+    </RadzenColumn>
+  </RadzenRow>
+</RadzenStack>

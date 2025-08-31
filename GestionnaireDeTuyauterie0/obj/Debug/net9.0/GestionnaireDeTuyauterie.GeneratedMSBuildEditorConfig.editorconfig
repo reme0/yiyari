@@ -1,0 +1,197 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = GestionnaireDeTuyauterie
+build_property.RootNamespace = GestionnaireDeTuyauterie
+build_property.ProjectDir = C:\Users\marya\OneDrive\Desktop\GestionnaireDeTuyauterie0\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\marya\OneDrive\Desktop\GestionnaireDeTuyauterie0
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Layout/LoginLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTG9naW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddApplicationRole.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRBcHBsaWNhdGlvblJvbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddApplicationUser.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRBcHBsaWNhdGlvblVzZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddClient.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRDbGllbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddClientDatum.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRDbGllbnREYXR1bS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddOverallTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRPdmVyYWxsVG90YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddPvcType.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRQdmNUeXBlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddSummaryTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRTdW1tYXJ5VG90YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRUb3RhbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/AddTotalParVille.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRUb3RhbFBhclZpbGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/ApplicationRoles.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBsaWNhdGlvblJvbGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/ApplicationUsers.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBsaWNhdGlvblVzZXJzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/ClientData.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDbGllbnREYXRhLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Clients.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDbGllbnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/ClientSummaries.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDbGllbnRTdW1tYXJpZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditApplicationUser.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0QXBwbGljYXRpb25Vc2VyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditClient.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0Q2xpZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditClientDatum.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0Q2xpZW50RGF0dW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditOverallTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0T3ZlcmFsbFRvdGFsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditPvcType.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0UHZjVHlwZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditSummaryTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0U3VtbWFyeVRvdGFsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditTotal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0VG90YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/EditTotalParVille.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0VG90YWxQYXJWaWxsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJbmRleC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/OverallTotals.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xPdmVyYWxsVG90YWxzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Profile.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9maWxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/PvcTypes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQdmNUeXBlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/SecurityCode.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xTZWN1cml0eUNvZGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/SummaryTotals.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xTdW1tYXJ5VG90YWxzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/TotalGenerals.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb3RhbEdlbmVyYWxzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/TotalParVilles.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb3RhbFBhclZpbGxlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Totals.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb3RhbHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/TotalsWithDesignations.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb3RhbHNXaXRoRGVzaWduYXRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/TotalVilles.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUb3RhbFZpbGxlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/Unauthorized.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVbmF1dGhvcml6ZWQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Pages/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/RedirectToLogin.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSZWRpcmVjdFRvTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marya/OneDrive/Desktop/GestionnaireDeTuyauterie0/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 

@@ -1,0 +1,57 @@
+@page "/edit-client-datum"
+
+@attribute [Authorize]
+<PageTitle>Edit ClientDatum</PageTitle>
+
+    <RadzenColumn SizeMD=12>
+        <RadzenAlert Shade="Shade.Lighter" Variant="Variant.Flat" Size="AlertSize.Small" AlertStyle="AlertStyle.Danger" Visible="@errorVisible">Cannot save ClientDatum</RadzenAlert>
+        <RadzenTemplateForm TItem="GestionnaireDeTuyauterie.Models.TuboLogicDBA.ClientDatum" Data="@(clientDatum)" Visible="@(clientDatum != null)" Submit="@FormSubmit">
+          <RadzenStack>
+            <RadzenFormField Text="Client" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenDropDownDataGrid Data="@(clientsForClientId)" TextProperty="ClientName" ValueProperty="ClientId" AllowClear=true
+                          style="display: block; width: 100%" @bind-Value="@(clientDatum.ClientId)" Name="ClientId"
+                           />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Pvc Type" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenDropDownDataGrid Data="@(pvcTypesForPvctypeId)" TextProperty="Designation" ValueProperty="PvctypeId" AllowClear=true
+                          style="display: block; width: 100%" @bind-Value="@(clientDatum.PvctypeId)" Name="PvctypeId"
+                           />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Qte Calcule" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(clientDatum.QteCalcule)" Name="QteCalcule" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="QteCalcule" Text="QteCalcule is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Qte Devis" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(clientDatum.QteDevis)" Name="QteDevis" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="QteDevis" Text="QteDevis is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Diffirence" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(clientDatum.Diffirence)" Name="Diffirence" />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Percentage" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(clientDatum.Percentage)" Name="Percentage" />
+              </ChildContent>
+            </RadzenFormField>
+          </RadzenStack>
+          <RadzenStack style="margin-top:1rem;" Orientation="Orientation.Horizontal" AlignItems="AlignItems.Center" JustifyContent="JustifyContent.End" Gap="0.5rem">
+                    <RadzenButton ButtonStyle="ButtonStyle.Primary" ButtonType="ButtonType.Submit" Icon="save" Text="Save" Variant="Variant.Flat" />
+                    <RadzenButton ButtonStyle="ButtonStyle.Light" Text="Cancel" Variant="Variant.Flat" Click="@CancelButtonClick"  />
+          </RadzenStack>
+        </RadzenTemplateForm>
+    </RadzenColumn>
+

@@ -1,0 +1,67 @@
+@page "/edit-summary-total"
+
+@attribute [Authorize]
+
+<PageTitle>Edit SummaryTotal</PageTitle>
+
+    <RadzenColumn SizeMD=12>
+        <RadzenAlert Shade="Shade.Lighter" Variant="Variant.Flat" Size="AlertSize.Small" AlertStyle="AlertStyle.Danger" Visible="@errorVisible">Cannot save SummaryTotal</RadzenAlert>
+        <RadzenTemplateForm TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.SummaryTotal" Data="@(summaryTotal)" Visible="@(summaryTotal != null)" Submit="@FormSubmit">
+          <RadzenStack>
+            <RadzenFormField Text="Type" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenTextBox style="display: block; width: 100%" @bind-Value="@(summaryTotal.Type)" Name="Type" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="Type" Text="Type is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Ville" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenTextBox style="display: block; width: 100%" @bind-Value="@(summaryTotal.Ville)" Name="Ville" />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Total Valeur" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(summaryTotal.TotalValeur)" Name="TotalValeur" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="TotalValeur" Text="TotalValeur is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Total Quantite" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(summaryTotal.TotalQuantite)" Name="TotalQuantite" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="TotalQuantite" Text="TotalQuantite is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Nombre Clients" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(summaryTotal.NombreClients)" Name="NombreClients" />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Pourcentage Valeur" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(summaryTotal.PourcentageValeur)" Name="PourcentageValeur" />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Pourcentage Quantite" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(summaryTotal.PourcentageQuantite)" Name="PourcentageQuantite" />
+              </ChildContent>
+            </RadzenFormField>
+            <RadzenFormField Text="Date Calcul" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenDatePicker DateFormat="dd/MM/yyyy" style="display: block; width: 100%" @bind-Value="@(summaryTotal.DateCalcul)" Name="DateCalcul" />
+              </ChildContent>
+            </RadzenFormField>
+          </RadzenStack>
+          <RadzenStack style="margin-top:1rem;" Orientation="Orientation.Horizontal" AlignItems="AlignItems.Center" JustifyContent="JustifyContent.End" Gap="0.5rem">
+                    <RadzenButton ButtonStyle="ButtonStyle.Primary" ButtonType="ButtonType.Submit" Icon="save" Text="Save" Variant="Variant.Flat" />
+                    <RadzenButton ButtonStyle="ButtonStyle.Light" Text="Cancel" Variant="Variant.Flat" Click="@CancelButtonClick"  />
+          </RadzenStack>
+        </RadzenTemplateForm>
+    </RadzenColumn>
+

@@ -1,0 +1,54 @@
+@page "/edit-total-par-ville"
+@attribute [Authorize]
+
+<PageTitle>Edit TotalParVille</PageTitle>
+
+    <RadzenColumn SizeMD=12>
+        <RadzenAlert Shade="Shade.Lighter" Variant="Variant.Flat" Size="AlertSize.Small" AlertStyle="AlertStyle.Danger" Visible="@errorVisible">Cannot save TotalParVille</RadzenAlert>
+        <RadzenTemplateForm TItem="GestionnaireDeTuyauterie.Models.TuboLogicDB.TotalParVille" Data="@(totalParVille)" Visible="@(totalParVille != null)" Submit="@FormSubmit">
+          <RadzenStack>
+            <RadzenFormField Text="Ville" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenTextBox style="display: block; width: 100%" @bind-Value="@(totalParVille.Ville)" Name="Ville" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="Ville" Text="Ville is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Total Valeur Ville" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(totalParVille.TotalValeurVille)" Name="TotalValeurVille" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="TotalValeurVille" Text="TotalValeurVille is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Total Quantite Ville" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(totalParVille.TotalQuantiteVille)" Name="TotalQuantiteVille" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="TotalQuantiteVille" Text="TotalQuantiteVille is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Nombre Clients" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenNumeric style="display: block; width: 100%" @bind-Value="@(totalParVille.NombreClients)" Name="NombreClients" />
+                  </ChildContent>    
+                  <Helper>
+                    <RadzenRequiredValidator Component="NombreClients" Text="NombreClients is required" />
+                  </Helper>
+            </RadzenFormField>
+            <RadzenFormField Text="Date Calcul" Variant="Variant.Filled">
+                  <ChildContent>
+                    <RadzenDatePicker DateFormat="dd/MM/yyyy" style="display: block; width: 100%" @bind-Value="@(totalParVille.DateCalcul)" Name="DateCalcul" />
+              </ChildContent>
+            </RadzenFormField>
+          </RadzenStack>
+          <RadzenStack style="margin-top:1rem;" Orientation="Orientation.Horizontal" AlignItems="AlignItems.Center" JustifyContent="JustifyContent.End" Gap="0.5rem">
+                    <RadzenButton ButtonStyle="ButtonStyle.Primary" ButtonType="ButtonType.Submit" Icon="save" Text="Save" Variant="Variant.Flat" />
+                    <RadzenButton ButtonStyle="ButtonStyle.Light" Text="Cancel" Variant="Variant.Flat" Click="@CancelButtonClick"  />
+          </RadzenStack>
+        </RadzenTemplateForm>
+    </RadzenColumn>
+
